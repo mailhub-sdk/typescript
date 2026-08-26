@@ -1,0 +1,10 @@
+export type { BlockContactRequest } from "./BlockContactRequest.js";
+export type { BlockContactsByGuidRequest } from "./BlockContactsByGuidRequest.js";
+export type { CreateContactRequest } from "./CreateContactRequest.js";
+export type { DeleteContactRequest } from "./DeleteContactRequest.js";
+export type { DeleteContactsByGuidRequest } from "./DeleteContactsByGuidRequest.js";
+export type { GetContactRequest } from "./GetContactRequest.js";
+export type { GetContactsRequest } from "./GetContactsRequest.js";
+export type { GetImportJobRequest } from "./GetImportJobRequest.js";
+export type { ImportContactsRequest } from "./ImportContactsRequest.js";
+export type { UpdateContactRequest } from "./UpdateContactRequest.js";

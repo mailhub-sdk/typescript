@@ -1,0 +1,10 @@
+export type { CreateSegmentRequest } from "./CreateSegmentRequest.js";
+export type { DeleteSegmentRequest } from "./DeleteSegmentRequest.js";
+export type { DeleteSegmentsByCodeRequest } from "./DeleteSegmentsByCodeRequest.js";
+export type { GetSegmentContactsRequest } from "./GetSegmentContactsRequest.js";
+export type { GetSegmentPreviewRequest } from "./GetSegmentPreviewRequest.js";
+export type { GetSegmentRequest } from "./GetSegmentRequest.js";
+export type { GetSegmentsRequest } from "./GetSegmentsRequest.js";
+export type { GetSegmentsUnionPreviewByCodeRequest } from "./GetSegmentsUnionPreviewByCodeRequest.js";
+export type { SyncSegmentRequest } from "./SyncSegmentRequest.js";
+export type { UpdateSegmentRequest } from "./UpdateSegmentRequest.js";

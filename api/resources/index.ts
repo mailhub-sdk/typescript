@@ -1,0 +1,14 @@
+export * from "./campaign/client/requests/index.js";
+export * as campaign from "./campaign/index.js";
+export * from "./contact/client/requests/index.js";
+export * as contact from "./contact/index.js";
+export * from "./customField/client/requests/index.js";
+export * as customField from "./customField/index.js";
+export * from "./media/client/requests/index.js";
+export * as media from "./media/index.js";
+export * from "./message/client/requests/index.js";
+export * as message from "./message/index.js";
+export * from "./segment/client/requests/index.js";
+export * as segment from "./segment/index.js";
+export * from "./template/client/requests/index.js";
+export * as template from "./template/index.js";
